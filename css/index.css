@@ -452,17 +452,9 @@ canvas:not(#ribbon-canvas),
   -ms-animation: scroll-down-effect 1.5s infinite;
   animation: scroll-down-effect 1.5s infinite;
 }
-.reward-main {
-  -webkit-animation: donate_effcet 0.3s 0.1s ease both;
-  -moz-animation: donate_effcet 0.3s 0.1s ease both;
-  -o-animation: donate_effcet 0.3s 0.1s ease both;
-  -ms-animation: donate_effcet 0.3s 0.1s ease both;
-  animation: donate_effcet 0.3s 0.1s ease both;
-}
 .btn-effects,
 .shuoshuo-navigation button:not(:disabled),
 #aside-content .card-info #card-info-btn,
-.post-reward .reward-button,
 #rightside > div > button,
 #rightside > div > a,
 .container .btn-beautify,
@@ -485,7 +477,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects:hover,
 .shuoshuo-navigation button:not(:disabled):hover,
 #aside-content .card-info #card-info-btn:hover,
-.post-reward .reward-button:hover,
 #rightside > div > button:hover,
 #rightside > div > a:hover,
 .container .btn-beautify:hover,
@@ -504,7 +495,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects:active,
 .shuoshuo-navigation button:not(:disabled):active,
 #aside-content .card-info #card-info-btn:active,
-.post-reward .reward-button:active,
 #rightside > div > button:active,
 #rightside > div > a:active,
 .container .btn-beautify:active,
@@ -525,7 +515,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects i,
 .shuoshuo-navigation button:not(:disabled) i,
 #aside-content .card-info #card-info-btn i,
-.post-reward .reward-button i,
 #rightside > div > button i,
 #rightside > div > a i,
 .container .btn-beautify i,
@@ -543,7 +532,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects:hover i,
 .shuoshuo-navigation button:not(:disabled):hover i,
 #aside-content .card-info #card-info-btn:hover i,
-.post-reward .reward-button:hover i,
 #rightside > div > button:hover i,
 #rightside > div > a:hover i,
 .container .btn-beautify:hover i,
@@ -559,7 +547,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects i + span,
 .shuoshuo-navigation button:not(:disabled) i + span,
 #aside-content .card-info #card-info-btn i + span,
-.post-reward .reward-button i + span,
 #rightside > div > button i + span,
 #rightside > div > a i + span,
 .container .btn-beautify i + span,
@@ -577,7 +564,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects:hover i + span,
 .shuoshuo-navigation button:not(:disabled):hover i + span,
 #aside-content .card-info #card-info-btn:hover i + span,
-.post-reward .reward-button:hover i + span,
 #rightside > div > button:hover i + span,
 #rightside > div > a:hover i + span,
 .container .btn-beautify:hover i + span,
@@ -589,7 +575,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects::before,
 .shuoshuo-navigation button:not(:disabled)::before,
 #aside-content .card-info #card-info-btn::before,
-.post-reward .reward-button::before,
 #rightside > div > button::before,
 #rightside > div > a::before,
 .container .btn-beautify::before,
@@ -617,7 +602,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects:hover::before,
 .shuoshuo-navigation button:not(:disabled):hover::before,
 #aside-content .card-info #card-info-btn:hover::before,
-.post-reward .reward-button:hover::before,
 #rightside > div > button:hover::before,
 #rightside > div > a:hover::before,
 .container .btn-beautify:hover::before,
@@ -629,7 +613,6 @@ canvas:not(#ribbon-canvas),
 .btn-effects > *,
 .shuoshuo-navigation button:not(:disabled) > *,
 #aside-content .card-info #card-info-btn > *,
-.post-reward .reward-button > *,
 #rightside > div > button > *,
 #rightside > div > a > *,
 .container .btn-beautify > *,
@@ -640,7 +623,6 @@ canvas:not(#ribbon-canvas),
   z-index: 2;
 }
 .btn-effects-large:hover,
-.post-reward .reward-button:hover,
 .container .btn-beautify.larger:hover {
   -webkit-box-shadow: 0 6px 16px rgba(0,0,0,0.2);
   box-shadow: 0 6px 16px rgba(0,0,0,0.2);
@@ -1330,94 +1312,6 @@ canvas:not(#ribbon-canvas),
     transform: translateY(0);
   }
 }
-@-moz-keyframes donate_effcet {
-  0% {
-    opacity: 0;
-    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
-    filter: alpha(opacity=0);
-    -webkit-transform: translateY(-20px);
-    -moz-transform: translateY(-20px);
-    -o-transform: translateY(-20px);
-    -ms-transform: translateY(-20px);
-    transform: translateY(-20px);
-  }
-  100% {
-    opacity: 1;
-    -ms-filter: none;
-    filter: none;
-    -webkit-transform: translateY(0);
-    -moz-transform: translateY(0);
-    -o-transform: translateY(0);
-    -ms-transform: translateY(0);
-    transform: translateY(0);
-  }
-}
-@-webkit-keyframes donate_effcet {
-  0% {
-    opacity: 0;
-    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
-    filter: alpha(opacity=0);
-    -webkit-transform: translateY(-20px);
-    -moz-transform: translateY(-20px);
-    -o-transform: translateY(-20px);
-    -ms-transform: translateY(-20px);
-    transform: translateY(-20px);
-  }
-  100% {
-    opacity: 1;
-    -ms-filter: none;
-    filter: none;
-    -webkit-transform: translateY(0);
-    -moz-transform: translateY(0);
-    -o-transform: translateY(0);
-    -ms-transform: translateY(0);
-    transform: translateY(0);
-  }
-}
-@-o-keyframes donate_effcet {
-  0% {
-    opacity: 0;
-    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
-    filter: alpha(opacity=0);
-    -webkit-transform: translateY(-20px);
-    -moz-transform: translateY(-20px);
-    -o-transform: translateY(-20px);
-    -ms-transform: translateY(-20px);
-    transform: translateY(-20px);
-  }
-  100% {
-    opacity: 1;
-    -ms-filter: none;
-    filter: none;
-    -webkit-transform: translateY(0);
-    -moz-transform: translateY(0);
-    -o-transform: translateY(0);
-    -ms-transform: translateY(0);
-    transform: translateY(0);
-  }
-}
-@keyframes donate_effcet {
-  0% {
-    opacity: 0;
-    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
-    filter: alpha(opacity=0);
-    -webkit-transform: translateY(-20px);
-    -moz-transform: translateY(-20px);
-    -o-transform: translateY(-20px);
-    -ms-transform: translateY(-20px);
-    transform: translateY(-20px);
-  }
-  100% {
-    opacity: 1;
-    -ms-filter: none;
-    filter: none;
-    -webkit-transform: translateY(0);
-    -moz-transform: translateY(0);
-    -o-transform: translateY(0);
-    -ms-transform: translateY(0);
-    transform: translateY(0);
-  }
-}
 @-moz-keyframes sidebarItem {
   0% {
     -webkit-transform: translateX(200px);
@@ -1632,7 +1526,6 @@ canvas:not(#ribbon-canvas),
   --text-highlight-color: #1f2d3d;
   --blockquote-color: #6a737d;
   --blockquote-bg: rgba(73,177,245,0.1);
-  --reward-pop: #f5f5f5;
   --toc-link-color: #666261;
   --card-box-shadow: 0 3px 8px 6px rgba(7,17,27,0.05);
   --card-hover-box-shadow: 0 3px 8px 6px rgba(7,17,27,0.09);
@@ -1994,7 +1887,7 @@ figure.highlight pre .javascript .function {
 .container pre,
 .container code {
   font-size: var(--global-font-size);
-  font-family: consolas, Menlo, monospace, 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
+  font-family: consolas, Menlo, monospace, 'PingFang SC', 'Microsoft JhengHei', sans-serif !important;
   border-radius: 6px;
 }
 .container code {
@@ -4591,9 +4484,6 @@ figure.highlight pre .javascript .function {
   border-bottom: 1px solid var(--light-grey);
   color: var(--text-highlight-color);
 }
-#post > #post-info .post-title .post-edit-link {
-  float: right;
-}
 #post > #post-info #post-meta,
 #post > #post-info #post-meta a {
   color: #78818a;
@@ -4610,9 +4500,6 @@ figure.highlight pre .javascript .function {
   #post-info .post-title {
     font-size: 2.1em;
   }
-}
-#post-info .post-title .post-edit-link {
-  padding-left: 10px;
 }
 #post-info #post-meta {
   color: var(--light-grey);
@@ -5189,15 +5076,10 @@ figure.highlight pre .javascript .function {
 .container.post-content ul > li {
   list-style-type: circle;
 }
-#post .tag_share:after {
-  display: block;
-  clear: both;
-  content: '';
-}
-#post .tag_share .post-meta__tag-list {
+#post .post-tags .post-meta__tag-list {
   display: inline-block;
 }
-#post .tag_share .post-meta__tags {
+#post .post-tags .post-meta__tags {
   display: inline-block;
   margin: 8px 8px 8px 0;
   padding: 0 12px;
@@ -5212,25 +5094,9 @@ figure.highlight pre .javascript .function {
   -ms-transition: all 0.2s ease-in-out;
   transition: all 0.2s ease-in-out;
 }
-#post .tag_share .post-meta__tags:hover {
+#post .post-tags .post-meta__tags:hover {
   background: #3b3b3b;
   color: var(--white);
-}
-#post .tag_share .post-share {
-  display: inline-block;
-  float: right;
-  margin: 8px 0 0;
-  width: fit-content;
-}
-#post .tag_share .post-share .social-share {
-  font-size: 0.85em;
-}
-#post .tag_share .post-share .social-share .social-share-icon {
-  margin: 0 4px;
-  width: 1.85em;
-  height: 1.85em;
-  font-size: 1.2em;
-  line-height: 1.85em;
 }
 #post .post-copyright {
   position: relative;
@@ -5329,85 +5195,6 @@ figure.highlight pre .javascript .function {
 }
 .relatedPosts > .relatedPosts-list .info .info-2 .info-item-1 {
   -webkit-line-clamp: 3;
-}
-.post-reward {
-  position: relative;
-  margin-top: 80px;
-  width: 100%;
-  text-align: center;
-  pointer-events: none;
-}
-.post-reward > * {
-  pointer-events: auto;
-}
-.post-reward .reward-button {
-  display: inline-block;
-  padding: 4px 24px;
-  background: var(--btn-bg);
-  color: var(--btn-color);
-  cursor: pointer;
-  border-radius: 6px;
-}
-.post-reward .reward-button i {
-  margin-right: 5px;
-  vertical-align: baseline;
-}
-.post-reward:hover .reward-button {
-  background: var(--btn-hover-color);
-}
-.post-reward:hover > .reward-main {
-  display: block;
-}
-.post-reward .reward-main {
-  position: absolute;
-  bottom: 50px;
-  left: 0;
-  z-index: 100;
-  display: none;
-  padding: 0 0 15px;
-  width: 100%;
-}
-.post-reward .reward-main .reward-all {
-  display: inline-block;
-  margin: 0;
-  padding: 20px 10px;
-  background: var(--reward-pop);
-  border-radius: 6px;
-}
-.post-reward .reward-main .reward-all:before {
-  position: absolute;
-  bottom: -10px;
-  left: 0;
-  width: 100%;
-  height: 20px;
-  content: '';
-}
-.post-reward .reward-main .reward-all:after {
-  position: absolute;
-  right: 0;
-  bottom: 2px;
-  left: 0;
-  margin: 0 auto;
-  width: 0;
-  height: 0;
-  border-top: 13px solid var(--reward-pop);
-  border-right: 13px solid transparent;
-  border-left: 13px solid transparent;
-  content: '';
-}
-.post-reward .reward-main .reward-all .reward-item {
-  display: inline-block;
-  padding: 0 8px;
-  list-style-type: none;
-  vertical-align: top;
-}
-.post-reward .reward-main .reward-all .reward-item img {
-  width: 130px;
-  height: 130px;
-}
-.post-reward .reward-main .reward-all .reward-item .post-qr-code-desc {
-  width: 130px;
-  color: #858585;
 }
 #rightside {
   position: fixed;
@@ -5736,26 +5523,6 @@ figure.highlight pre .javascript .function {
   -o-transform: scaleY(1);
   -ms-transform: scaleY(1);
   transform: scaleY(1);
-}
-.aplayer {
-  color: #4c4948;
-}
-.container .aplayer {
-  margin: 0 0 20px;
-}
-.container .aplayer ol,
-.container .aplayer ul {
-  margin: 0;
-  padding: 0;
-}
-.container .aplayer ol li,
-.container .aplayer ul li {
-  margin: 0;
-  padding: 0 15px;
-}
-.container .aplayer ol li:before,
-.container .aplayer ul li:before {
-  content: none;
 }
 @media screen and (max-width: 768px) {
   .fancybox__toolbar__column.is-middle {
@@ -7162,7 +6929,6 @@ blockquote.pullquote.right {
   --text-highlight-color: rgba(255,255,255,0.9);
   --blockquote-color: rgba(255,255,255,0.7);
   --blockquote-bg: #2c2c2c;
-  --reward-pop: #2c2c2c;
   --toc-link-color: rgba(255,255,255,0.6);
   --scrollbar-color: #525252;
   --timeline-bg: #1f1f1f;
@@ -7237,9 +7003,6 @@ blockquote.pullquote.right {
 }
 [data-theme='dark'] .container .note code {
   background: rgba(27,31,35,0.05);
-}
-[data-theme='dark'] .container .aplayer {
-  filter: brightness(0.8);
 }
 [data-theme='dark'] .container kbd {
   border-color: #696969;
